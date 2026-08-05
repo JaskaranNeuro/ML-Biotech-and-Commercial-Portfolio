@@ -13,3 +13,8 @@ env/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Personal study notes & Office documents
+*.docx
+*.doc
+~$*.docx
